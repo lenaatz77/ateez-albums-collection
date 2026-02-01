@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATEEZ Albums</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>ATEEZ Albums</h1>
+    <button id="home-btn">Home</button>
+</header>
+
+<!-- Menú Home -->
+<div id="home-menu">
+    <h2>Ver álbumes guardados</h2>
+    <button id="show-have">Lo tengo</button>
+    <button id="show-want">Lo quiero</button>
+    <button id="show-all">Todos</button>
+</div>
+
+<!-- Contenedor de álbumes -->
+<div id="album-container">
+    <!-- Album 1 -->
+    <div class="album" data-title="Treasure EP.1" data-date="2018-10-24" data-img="album1.jpg">
+        <img src="album1.jpg" alt="Treasure EP.1">
+        <h3>Treasure EP.1</h3>
+        <div>
+            <button class="album-btn have">Lo tengo</button>
+            <button class="album-btn want">Lo quiero</button>
+            <button class="album-btn remove">Quitar</button>
+        </div>
+    </div>
+
+    <!-- Album 2 -->
+    <div class="album" data-title="Treasure EP.2" data-date="2019-01-15" data-img="album2.jpg">
+        <img src="album2.jpg" alt="Treasure EP.2">
+        <h3>Treasure EP.2</h3>
+        <div>
+            <button class="album-btn have">Lo tengo</button>
+            <button class="album-btn want">Lo quiero</button>
+            <button class="album-btn remove">Quitar</button>
+        </div>
+    </div>
+
+    <!-- Album 3 -->
+    <div class="album" data-title="Treasure EP.3" data-date="2019-04-29" data-img="album3.jpg">
+        <img src="album3.jpg" alt="Treasure EP.3">
+        <h3>Treasure EP.3</h3>
+        <div>
+            <button class="album-btn have">Lo tengo</button>
+            <button class="album-btn want">Lo quiero</button>
+            <button class="album-btn remove">Quitar</button>
+        </div>
+    </div>
+</div>
+
+<!-- Modal de álbum -->
+<div id="album-modal" class="modal">
+    <div class="modal-content">
+        <span id="close-modal">&times;</span>
+        <img id="album-img" src="" alt="Album">
+        <h2 id="album-title">Título del álbum</h2>
+        <p id="album-date">Fecha de lanzamiento</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

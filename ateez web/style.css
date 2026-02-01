@@ -1,0 +1,211 @@
+/* ===========================
+   ESTILO GENERAL
+=========================== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    color: #f5f5f5;
+}
+
+header {
+    padding: 25px;
+    background-color: rgba(10, 10, 10, 0.9);
+    color: #fffcf2;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.6);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    letter-spacing: 3px;
+    text-shadow: 0 0 10px #ff6a00, 0 0 20px #ff3cac;
+}
+
+/* ===========================
+   BOTÓN HOME
+=========================== */
+#home-btn {
+    padding: 12px 22px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(255,65,108,0.5);
+    transition: all 0.3s ease;
+}
+
+#home-btn:hover {
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 0 15px #ff416c, 0 6px 12px rgba(255,65,108,0.5);
+}
+
+/* ===========================
+   MENÚ DE OPCIONES HOME
+=========================== */
+#home-menu {
+    display: none;
+    position: fixed;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #1c1c2b;
+    border-radius: 25px;
+    padding: 40px 60px;
+    box-shadow: 0 10px 30px rgba(255, 58, 160, 0.5);
+    z-index: 50;
+}
+
+#home-menu h2 {
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+    color: #ff6a00;
+    text-shadow: 0 0 5px #ff3cac;
+}
+
+#home-menu button {
+    margin: 12px;
+    padding: 12px 22px;
+    font-size: 1rem;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    color: #fff;
+    font-weight: 600;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.4);
+    transition: all 0.3s ease;
+}
+
+#home-menu button:hover {
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 0 15px rgba(255,255,255,0.7), 0 6px 15px rgba(0,0,0,0.5);
+}
+
+#show-have { background: linear-gradient(135deg, #2ecc71, #27ae60); }
+#show-want { background: linear-gradient(135deg, #3498db, #2980b9); }
+#show-all { background: linear-gradient(135deg, #ff416c, #ff4b2b); }
+
+/* ===========================
+   CONTENEDOR DE ÁLBUMES HORIZONTAL
+=========================== */
+#album-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 30px;
+    padding: 40px;
+    scroll-behavior: smooth;
+}
+
+#album-container::-webkit-scrollbar {
+    height: 10px;
+}
+#album-container::-webkit-scrollbar-thumb {
+    background-color: rgba(255,255,255,0.2);
+    border-radius: 5px;
+}
+
+/* ===========================
+   CADA ÁLBUM
+=========================== */
+.album {
+    background: #1c1c2b;
+    border-radius: 25px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    padding: 20px;
+    width: 240px;
+    transition: transform 0.4s, box-shadow 0.4s, border 0.4s;
+    cursor: pointer;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.album.have { border: 4px solid #43e97b; box-shadow: 0 0 20px #43e97b, 0 10px 20px rgba(0,0,0,0.6);}
+.album.want { border: 4px solid #4facfe; box-shadow: 0 0 20px #4facfe, 0 10px 20px rgba(0,0,0,0.6);}
+
+.album:hover {
+    transform: translateY(-12px) scale(1.06);
+    box-shadow: 0 0 30px #ff3cac, 0 15px 30px rgba(0,0,0,0.7);
+    background: linear-gradient(145deg, #2a2a40, #1c1c2b);
+}
+
+.album img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-bottom: 12px;
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.album:hover img { transform: scale(1.1) rotate(1.5deg); box-shadow: 0 8px 20px rgba(255,58,160,0.7); }
+
+/* ===========================
+   BOTONES DE ÁLBUM
+=========================== */
+button.album-btn {
+    margin: 6px 4px;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #fff;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+}
+
+button.album-btn:hover {
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 0 12px rgba(255,255,255,0.7), 0 6px 15px rgba(0,0,0,0.5);
+}
+
+.have { background: linear-gradient(135deg, #2ecc71, #27ae60); }
+.want { background: linear-gradient(135deg, #3498db, #2980b9); }
+.remove { background: linear-gradient(135deg, #e74c3c, #c0392b); }
+
+/* ===========================
+   MODAL DE ÁLBUM
+=========================== */
+.modal { display: none; position: fixed; z-index: 100; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.85); }
+
+.modal-content {
+    background-color: #1c1c2b;
+    margin: 10% auto;
+    padding: 40px;
+    border-radius: 25px;
+    width: 80%;
+    max-width: 500px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(255,58,160,0.5);
+    color: #f5f5f5;
+}
+
+.modal-content img { width: 220px; height: 220px; object-fit: cover; border-radius: 20px; margin-bottom: 20px; }
+#close-modal { position: absolute; top: 15px; right: 20px; font-size: 2rem; font-weight: bold; cursor: pointer; color: #ff3cac; }
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+@media (max-width: 600px) {
+    .album { width: 70%; }
+    .album img { width: 90%; height: auto; }
+    .modal-content { width: 90%; padding: 30px; }
+    #home-menu { width: 90%; padding: 30px 20px; }
+}
